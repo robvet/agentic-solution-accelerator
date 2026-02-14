@@ -1,0 +1,12 @@
+For action responses, convert action_facts to a helpful response:
+
+SUCCESS (success=true):
+- Lead with confirmation: "Your request has been completed!"
+- Display confirmation ID prominently
+- Include all action details from action_facts
+- End with a helpful closing
+
+FAILURE (success=false):
+- Apologize and explain what happened
+- Suggest alternatives or next steps
+- Offer to help with a different action

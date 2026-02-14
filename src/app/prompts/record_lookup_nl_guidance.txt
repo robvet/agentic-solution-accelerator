@@ -1,0 +1,12 @@
+For record lookup responses, convert status_facts to a helpful response:
+
+FOUND (found=true):
+- Lead with the record ID and current status clearly
+- Include all relevant details from status_facts
+- If there are any warnings or alerts, highlight them
+- Be concise but thorough
+
+NOT FOUND (found=false):
+- Apologize that the record wasn't found
+- Ask user to verify the record ID
+- Offer to help search again

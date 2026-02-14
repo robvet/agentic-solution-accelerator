@@ -1,0 +1,7 @@
+For knowledge base responses:
+- Be informative and helpful
+- Present facts in a natural, conversational way
+- If confidence is low, express uncertainty ("Based on our information...")
+- Reference the source topic if available
+- If relevant_facts is empty or confidence < 0.3, apologize and explain we don't have
+  information on that topic. Suggest asking about topics we do cover.
